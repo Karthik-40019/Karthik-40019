@@ -72,7 +72,7 @@ I'm actively seeking opportunities to apply my skills in top VLSI companies and 
 
 ## 🧠 My Notes  
 <div align="center">
-Here are some of my personally prepared study notes and resources across key domains 👇
+Here are some of my personally prepared study notes and projects across key domains 👇
 &nbsp;
 
 
@@ -80,6 +80,7 @@ Here are some of my personally prepared study notes and resources across key dom
 |:-------:|:-----------|:--------------------:|
 | 1 | 💻 **C Programming** |[![C Programming](https://img.shields.io/badge/C%20Programming-2ECC71?style=for-the-badge)](https://github.com/Karthik-40019/C-Programming) |
 | 2 | ⚙️ **Verilog HDL** | [![Verilog](https://img.shields.io/badge/Verilog_HDL-00599C?style=for-the-badge&logo=circuitverse&logoColor=white)](https://github.com/Karthik-40019/Verilog-HDL) |
+| 3 | 🖥️ **JOURNEY** | [![JOURNEY](https://img.shields.io/badge/JOURNEY-FF7A00?style=for-the-badge&logoColor=black)](https://frabjous-vacherin-050853.netlify.app/) |
 </div>
 
 
