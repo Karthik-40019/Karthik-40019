@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-I'm a passionate Electronics and Communication Engineering student at KLH University, Hyderabad, currently in my third year. My primary focus is on VLSI Design with strong expertise in Verilog and Cadence tools. 
+I'm a passionate Electronics and Communication Engineering student at KLH University, Hyderabad, currently in my Final year. My primary focus is on VLSI Design with strong expertise in Verilog and Cadence tools. 
 I'm actively seeking opportunities to apply my skills in top VLSI companies and continue growing in areas like chip design, digital logic, and hardware modeling.
 </p>
 
